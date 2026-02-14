@@ -1,0 +1,36 @@
+📁 项目文件清单
+
+  clip-robust-reasoning/
+  ├── README.md                    ✅ 项目说明
+  ├── RUNME_CHECKLIST.md          ✅ 运行检查清单
+  ├── PROJECT_SUMMARY.md          ✅ 项目总结
+  ├── FINAL_DELIVERY.md           ✅ 交付文档
+  ├── requirements.txt            ✅ 依赖列表
+  ├── setup.py                    ✅ 安装配置
+  │
+  ├── configs/
+  │   └── default.yaml            ✅ 默认配置
+  │
+  ├── src/                        ✅ 核心代码（12个文件）
+  │   ├── clip_utils.py
+  │   ├── datasets.py
+  │   ├── prompt_gen.py
+  │   ├── prompt_select.py
+  │   ├── layer_fusion.py
+  │   ├── train_fusion.py
+  │   ├── evaluate_zeroshot.py
+  │   └── rag/
+  │       ├── retriever.py
+  │       ├── evidence_check.py
+  │       └── rag_infer.py
+  │
+  ├── scripts/                    ✅ 实验脚本（6个）
+  │   ├── download_data.sh
+  │   ├── run_quick_test.sh
+  │   ├── run_zeroshot_baselines.sh
+  │   ├── run_prompt_select.sh
+  │   ├── run_layer_fusion.sh
+  │   └── run_rag_demo.sh
+  │
+  ├── data/                       ✅ 数据目录
+  └── outputs/                    ✅ 输出目录

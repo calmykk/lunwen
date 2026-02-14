@@ -1,0 +1,54 @@
+# 默认配置
+
+# 模型配置
+model:
+  clip_model: "ViT-B/32"
+  device: "cuda"
+  freeze_clip: true
+
+# 提示生成配置
+prompt_generation:
+  mode: "rule"  # rule | llm
+  num_prompts: 20
+  llm_model: "gpt-3.5-turbo"  # 仅当 mode=llm 时使用
+  temperature: 0.7
+
+# 提示筛选配置
+prompt_selection:
+  top_m: 5
+  separability_weight: 0.6
+  consistency_weight: 0.4
+  use_validation: false
+
+# 层融合配置
+layer_fusion:
+  num_layers: 12  # ViT-B/32 有 12 层
+  hidden_dim: 128
+  dropout: 0.1
+  learning_rate: 0.001
+  epochs: 10
+  batch_size: 32
+
+# RAG 配置
+rag:
+  retriever: "clip"
+  top_k: 5
+  consistency_threshold: 0.7
+  evidence_db: "data/evidence_db/"
+  mode: "rule"  # rule | llm
+
+# 数据集配置
+datasets:
+  cifar100:
+    root: "data/cifar100"
+    num_classes: 100
+  pets:
+    root: "data/oxford-pets"
+    num_classes: 37
+
+# 实验配置
+experiment:
+  seed: 42
+  output_dir: "outputs/"
+  save_predictions: true
+  save_visualizations: true
